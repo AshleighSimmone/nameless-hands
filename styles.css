@@ -6,7 +6,7 @@ header {
 }
 
 header h1 {
-  color: #D4AF57
+  color: #D4AF57;
   font-family: Georgia, serif;
   font-size: 42px;
   margin: 0;
@@ -14,7 +14,7 @@ header h1 {
 
 header p {
   font-size: 18px;
-  margin 10px 0 20px;
+  margin: 10px 0 20px;
 }
 
 a {
