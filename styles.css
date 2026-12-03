@@ -7,7 +7,6 @@ header {
 
 a {
   color: #426B39;
-  text-shadow: 2px 2px 5px #006400;
 }
 
 header a {
@@ -19,7 +18,7 @@ header a {
 }
 
 header a:hover {
-  color: D4AF57;
+  color: #D4AF57;
 }
 
 body {
