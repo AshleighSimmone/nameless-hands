@@ -60,3 +60,8 @@ body {
   text-align: left;
   line-height: 1.8;
 }
+
+h2 {
+  color: #426B39;
+  font-family: Georgia, serif;
+}
